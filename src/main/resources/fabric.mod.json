@@ -3,7 +3,7 @@
 	"id": "copperpack",
 	"version": "${version}",
 	"name": "Copper Pack",
-	"description": "All the copper mods in one jar: Copper Bucket, Shears, Furnace, Hopper, Anvil, Fishing Rod and Flint and Steel.",
+	"description": "All the copper mods in one jar: Copper Bucket, Shears, Furnace, Hopper, Anvil, Fishing Rod, Flint and Steel and Quarry Pick.",
 	"authors": [
 		"Uipg9"
 	],

@@ -9,10 +9,10 @@ import org.junit.jupiter.api.Test;
 
 class BundledModsTest {
 	@Test
-	void bundlesAllSevenCopperMods() {
+	void bundlesAllEightCopperMods() {
 		assertEquals(
 			List.of("copperbucket", "coppershears", "copperfurnace", "copperhopper",
-				"copperanvil", "copperfishingrod", "copperflintandsteel"),
+				"copperanvil", "copperfishingrod", "copperflintandsteel", "copperquarrypick"),
 			BundledMods.ALL.stream().map(BundledMods.Entry::modId).toList());
 	}
 

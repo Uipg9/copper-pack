@@ -2,7 +2,7 @@
 
 # Copper Pack
 
-All seven copper mods in one jar, for Minecraft **26.3** (Fabric). Requires Fabric API.
+All eight copper mods in one jar, for Minecraft **26.3** (Fabric). Requires Fabric API.
 
 | Mod | What it adds |
 |---|---|
@@ -13,6 +13,7 @@ All seven copper mods in one jar, for Minecraft **26.3** (Fabric). Requires Fabr
 | Copper Anvil | A cheaper anvil that wears out twice as fast |
 | Copper Fishing Rod | A fishing rod with a built-in Lure I |
 | Copper Flint and Steel | Cheaper flint and steel, 40 durability |
+| Copper Quarry Pick | Stone drops 2-4 cobble per block; less as it oxidizes (scrape or wax it) |
 
 Each mod is also available on its own. Don't install a single mod next to the pack.
 

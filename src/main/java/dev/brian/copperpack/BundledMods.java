@@ -19,7 +19,8 @@ public final class BundledMods {
 		new Entry("copperhopper", "copperhopper:copper_hopper"),
 		new Entry("copperanvil", "copperanvil:copper_anvil"),
 		new Entry("copperfishingrod", "copperfishingrod:copper_fishing_rod"),
-		new Entry("copperflintandsteel", "copperflintandsteel:copper_flint_and_steel"));
+		new Entry("copperflintandsteel", "copperflintandsteel:copper_flint_and_steel"),
+		new Entry("copperquarrypick", "copperquarrypick:copper_quarry_pick"));
 
 	private BundledMods() {}
 }
