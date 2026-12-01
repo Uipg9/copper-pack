@@ -1,4 +1,6 @@
-# Manual-only CI: the bundled copper mods come from the local maven repo (~/.m2).
+# Manual-only CI. The bundled copper mods are not on any public maven, so CI clones each one
+# (github.com/Uipg9/<modid>, list from gradle.properties bundled_mods) and publishes it to
+# ~/.m2 before building the pack. Each mod's main branch must be at bundled_mods_version.
 
 name: build
 on: workflow_dispatch
@@ -16,6 +18,15 @@ jobs:
         with:
           java-version: '25'
           distribution: 'microsoft'
+      - name: publish bundled copper mods to maven local
+        run: |
+          set -euo pipefail
+          mods=$(grep '^bundled_mods=' gradle.properties | cut -d= -f2 | tr ',' ' ')
+          mkdir -p "$RUNNER_TEMP/mods"
+          for mod in $mods; do
+            git clone --depth 1 "https://github.com/Uipg9/$mod.git" "$RUNNER_TEMP/mods/$mod"
+            (cd "$RUNNER_TEMP/mods/$mod" && chmod +x ./gradlew && ./gradlew publishToMavenLocal --no-daemon)
+          done
       - name: make gradle wrapper executable
         run: chmod +x ./gradlew
       - name: build

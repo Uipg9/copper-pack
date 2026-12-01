@@ -68,6 +68,8 @@ tasks.test {
 	useJUnitPlatform()
 	// ModMetadataTest checks fabric.mod.json against this value.
 	systemProperty "minecraft_dependency", project.minecraft_dependency
+	// BundledModsTest checks BundledMods.ALL and fabric.mod.json depends against this list.
+	systemProperty "bundled_mods", project.bundled_mods
 }
 
 processResources {
